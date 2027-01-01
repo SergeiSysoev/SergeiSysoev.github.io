@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sergei Sysoev: where to find my tools and books</title>
+<meta name="description" content="Sheet Metal Calculator and Sheet Metal Trainer are now on sergeisysoev.com.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="Sergei Sysoev">
+<meta property="og:description" content="Sheet Metal Calculator and Sheet Metal Trainer are now on sergeisysoev.com.">
+<meta property="og:image" content="https://sergeisysoev.com/assets/og-library.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var l = null; try { l = localStorage.getItem('home_lang'); } catch (e) {}
+  if (l !== 'en' && l !== 'ru') l = (navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en';
+  document.documentElement.lang = l;
+})();
+</script>
+<style>
+@font-face { font-family: Inter; src: url(/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Inter; src: url(/inter-cyr-400.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0400-045F, U+2116, U+00AB, U+00BB; }
+@font-face { font-family: Inter; src: url(/inter-cyr-700.woff2) format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0400-045F, U+2116, U+00AB, U+00BB; }
+@font-face { font-family: Archivo; src: url(/archivo.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #fff; --ink: #14161a; --soft: #565c66; --line: #d9dbdf; --btn: #14161a; --on: #fff; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d0f12; --ink: #f3f4f6; --soft: #a9afb9; --line: #2c3038; --btn: #f3f4f6; --on: #14161a; } }
+* { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 Inter, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+.wrap { max-width: 720px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 20px 56px; }
+.top { display: flex; justify-content: flex-end; } .top button { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: none; color: inherit; font: 600 15px/1 Inter, sans-serif; cursor: pointer; }
+h1, h2 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.02em; line-height: 1.12; margin: 0; } h1 { font-size: clamp(34px, 9vw, 48px); margin-top: 20px; } h2 { font-size: 22px; }
+p { margin: 0; } .lead { margin: 16px 0 36px; font-size: 19px; line-height: 1.5; color: var(--soft); max-width: 36em; } .lead a { color: inherit; }
+.item { display: grid; gap: 10px; padding: 24px 0; border-top: 1px solid var(--line); } .item p { color: var(--soft); max-width: 36em; }
+.btn { justify-self: start; display: inline-flex; align-items: center; min-height: 48px; margin-top: 6px; padding: 10px 20px; border: 1px solid var(--btn); border-radius: 12px; background: var(--btn); color: var(--on); font-weight: 600; text-decoration: none; } .btn.quiet { background: none; color: inherit; border-color: var(--line); }
+:focus-visible { outline: 3px solid #4c9bf0; outline-offset: 2px; }
+html[lang=en] [lang=ru], html[lang=ru] [lang=en] { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><button type="button" id="lang"><span lang="en">Русский</span><span lang="ru">English</span></button></div>
+<main>
+<h1><span lang="en">Sergei Sysoev</span><span lang="ru">Сергей Сысоев</span></h1>
+<p class="lead"><span lang="en">My calculator and trainer for sheet metal work are now on my own site, <a href="https://sergeisysoev.com/">sergeisysoev.com</a>. The old links still open them.</span><span lang="ru">Калькулятор и тренажёр для sheet metal теперь на моём сайте <a href="https://sergeisysoev.com/">sergeisysoev.com</a>. Старые ссылки тоже работают и сами откроют нужную страницу.</span></p>
+<section class="item"><h2>Sheet Metal Calculator</h2><p><span lang="en">It used to be called HVAC Pro Calc. Feet, inches and fractions, sheet metal layout and duct size. It draws the part while you enter its sizes.</span><span lang="ru">Раньше назывался HVAC Pro Calc. Футы, дюймы и дроби, разметка sheet metal и размер duct. Пока вы вводите размеры, он рисует деталь.</span></p><a class="btn" data-tool href="https://sergeisysoev.com/calculator/"><span lang="en">Open the calculator</span><span lang="ru">Открыть калькулятор</span></a></section>
+<section class="item"><h2>Sheet Metal Trainer</h2><p><span lang="en">Lay out duct fittings step by step, read short lessons and take practice tests.</span><span lang="ru">Чертите развёртки duct fittings по шагам, читайте короткие уроки и проверяйте себя в тестах.</span></p><a class="btn" data-tool href="https://sergeisysoev.com/sheet-metal/"><span lang="en">Open the trainer</span><span lang="ru">Открыть тренажёр</span></a></section>
+<section class="item"><h2><span lang="en">Boat Electrical: The Owner’s Desk Reference</span><span lang="ru">Электрика лодки: Настольная книга владельца</span></h2><p><span lang="en">My free handbook for boat owners. Start with what you noticed and find out what to measure.</span><span lang="ru">Мой бесплатный справочник для владельцев лодок. Начинаете с того, что заметили, и узнаёте, что измерить.</span></p><a class="btn quiet" lang="en" href="https://apluxor.com/book/">Read the handbook</a><a class="btn quiet" lang="ru" href="https://apluxor.com/ru/book/">Читать справочник</a></section>
+<section class="item"><h2><span lang="en">WA Motorcycle Knowledge Test</span><span lang="ru">Тест на мотоцикл, штат Вашингтон</span></h2><p><span lang="en">Practice for the Washington motorcycle knowledge test. It’s still here, at the same address.</span><span lang="ru">Подготовка к теории на мотоцикл в штате Вашингтон. Осталась здесь, по прежнему адресу.</span></p><a class="btn quiet" href="/wa-moto-prep/"><span lang="en">Start practice</span><span lang="ru">Начать тренировку</span></a></section>
+</main>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, chosen = null; try { chosen = localStorage.getItem('home_lang'); } catch (e) {}
+  function links() { document.querySelectorAll('[data-tool]').forEach(function (a) { a.href = a.href.split('?')[0] + (chosen ? '?lang=' + root.lang : ''); }); }
+  document.getElementById('lang').addEventListener('click', function () { root.lang = root.lang === 'ru' ? 'en' : 'ru'; chosen = root.lang; try { localStorage.setItem('home_lang', chosen); } catch (e) {} links(); });
+  links();
+})();
+</script>
+</body>
+</html>
